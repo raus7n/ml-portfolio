@@ -1,0 +1,180 @@
+{
+  "optimal_cost": 6.093641448764229,
+  "base_stock": {
+    "target": 19,
+    "cost": 6.310113770748795,
+    "gap_pct": 3.5524295908231585
+  },
+  "summary": [
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "mean_gap_pct": 161.8699917984348,
+      "std_gap_pct": 266.7258994012171,
+      "worst_gap_pct": 638.4746779146595
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "mean_gap_pct": 62.23637058427433,
+      "std_gap_pct": 12.544364705684577,
+      "worst_gap_pct": 81.73400814589347
+    },
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "mean_gap_pct": 5.157858412997579,
+      "std_gap_pct": 2.411728968957713,
+      "worst_gap_pct": 9.1585064752421
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "mean_gap_pct": 0.8636961575329094,
+      "std_gap_pct": 0.22538337607639006,
+      "worst_gap_pct": 1.203656613066384
+    }
+  ],
+  "runs": [
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "seed": 0,
+      "train_seconds": 9.1,
+      "average_cost": 6.3354829602663045
+    },
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "seed": 1,
+      "train_seconds": 9.1,
+      "average_cost": 6.304920504847204
+    },
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "seed": 2,
+      "train_seconds": 9.1,
+      "average_cost": 6.30759632275629
+    },
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "seed": 3,
+      "train_seconds": 9.1,
+      "average_cost": 6.439986451138977
+    },
+    {
+      "agent": "q_learning",
+      "steps": 2000000,
+      "seed": 4,
+      "train_seconds": 6.9,
+      "average_cost": 6.651727995427338
+    },
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "seed": 0,
+      "train_seconds": 0.9,
+      "average_cost": 44.99999906203583
+    },
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "seed": 1,
+      "train_seconds": 0.9,
+      "average_cost": 7.87290165853814
+    },
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "seed": 2,
+      "train_seconds": 0.9,
+      "average_cost": 8.480750845042296
+    },
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "seed": 3,
+      "train_seconds": 0.8,
+      "average_cost": 8.483183403957293
+    },
+    {
+      "agent": "q_learning",
+      "steps": 200000,
+      "seed": 4,
+      "train_seconds": 0.8,
+      "average_cost": 9.950256840950985
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "seed": 0,
+      "train_seconds": 291.6,
+      "average_cost": 6.166987967038834
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "seed": 1,
+      "train_seconds": 293.3,
+      "average_cost": 6.136032602587579
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "seed": 2,
+      "train_seconds": 291.6,
+      "average_cost": 6.15141298403752
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "seed": 3,
+      "train_seconds": 304.6,
+      "average_cost": 6.144468063344107
+    },
+    {
+      "agent": "ppo",
+      "steps": 2000000,
+      "seed": 4,
+      "train_seconds": 290.8,
+      "average_cost": 6.132458362047153
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "seed": 0,
+      "train_seconds": 10.2,
+      "average_cost": 9.250005020290763
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "seed": 1,
+      "train_seconds": 10.2,
+      "average_cost": 11.074218846878725
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "seed": 2,
+      "train_seconds": 7.5,
+      "average_cost": 9.592352887995322
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "seed": 3,
+      "train_seconds": 6.9,
+      "average_cost": 9.308972019640024
+    },
+    {
+      "agent": "ppo",
+      "steps": 200000,
+      "seed": 4,
+      "train_seconds": 5.2,
+      "average_cost": 10.204964839665559
+    }
+  ]
+}
