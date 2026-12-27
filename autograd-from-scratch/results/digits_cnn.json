@@ -1,0 +1,33 @@
+{
+  "model": "cnn",
+  "epochs": 15,
+  "mean_accuracy": 0.9862222222222222,
+  "std_accuracy": 0.003975231959999652,
+  "runs": [
+    {
+      "seed": 0,
+      "test_accuracy": 0.9911111111111112,
+      "train_seconds": 10.46
+    },
+    {
+      "seed": 1,
+      "test_accuracy": 0.9822222222222222,
+      "train_seconds": 10.34
+    },
+    {
+      "seed": 2,
+      "test_accuracy": 0.9822222222222222,
+      "train_seconds": 10.37
+    },
+    {
+      "seed": 3,
+      "test_accuracy": 0.9866666666666667,
+      "train_seconds": 5.49
+    },
+    {
+      "seed": 4,
+      "test_accuracy": 0.9888888888888889,
+      "train_seconds": 5.38
+    }
+  ]
+}

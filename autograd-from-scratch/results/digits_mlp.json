@@ -1,0 +1,33 @@
+{
+  "model": "mlp",
+  "epochs": 15,
+  "mean_accuracy": 0.9675555555555556,
+  "std_accuracy": 0.005115939748098405,
+  "runs": [
+    {
+      "seed": 0,
+      "test_accuracy": 0.9622222222222222,
+      "train_seconds": 0.33
+    },
+    {
+      "seed": 1,
+      "test_accuracy": 0.9733333333333334,
+      "train_seconds": 1.06
+    },
+    {
+      "seed": 2,
+      "test_accuracy": 0.9688888888888889,
+      "train_seconds": 1.25
+    },
+    {
+      "seed": 3,
+      "test_accuracy": 0.9711111111111111,
+      "train_seconds": 2.79
+    },
+    {
+      "seed": 4,
+      "test_accuracy": 0.9622222222222222,
+      "train_seconds": 1.39
+    }
+  ]
+}
