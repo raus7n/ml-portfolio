@@ -1,0 +1,31 @@
+{
+  "no_real_difference": {
+    "z_test_stop_at_first_p_below_0.05": 0.2585,
+    "z_test_single_final_look": 0.05325,
+    "always_valid_stop_any_time": 0.014
+  },
+  "real_lift_of_1_point": {
+    "z_test_stop_at_first_p_below_0.05": 0.9445,
+    "z_test_single_final_look": 0.9,
+    "always_valid_stop_any_time": 0.6265
+  },
+  "judge": {
+    "judge_only": {
+      "bias": 0.05501105000000006,
+      "ci_width": 0.02384149301181237,
+      "coverage": 0.0
+    },
+    "human_only": {
+      "bias": 0.0007325000000001358,
+      "ci_width": 0.12688106632827723,
+      "coverage": 0.94475
+    },
+    "corrected": {
+      "bias": 0.0003748000000001195,
+      "ci_width": 0.09956045198071825,
+      "coverage": 0.94575
+    }
+  },
+  "paired_bootstrap_coverage": 0.951,
+  "users_per_arm_for_1_point_lift": 14749
+}

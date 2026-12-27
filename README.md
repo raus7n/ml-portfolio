@@ -6,3 +6,4 @@ README with measured results, tests and known limitations.
 | Project | What it covers |
 |---|---|
 | [autograd-from-scratch](autograd-from-scratch) | Backpropagation, layers and optimizers in NumPy, checked against PyTorch |
+| [model-evaluation](model-evaluation) | Release gates, judge bias correction, A/B testing and drift detection |

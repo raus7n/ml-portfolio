@@ -1,0 +1,23 @@
+[project]
+name = "evalgate"
+version = "0.1.0"
+description = "Statistical release gates, judge calibration, A/B tests and drift checks for models"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+evalgate = "evalgate.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["evalgate"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
